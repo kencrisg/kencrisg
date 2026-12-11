@@ -63,12 +63,12 @@ designed a data warehouse and created the reports in Power BI.
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kencrisg&theme=radical">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kencrisg&theme=radical&layout=compact">
+  <img src="https://github-stats-extended.vercel.app/api?username=kencrisg&theme=radical">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=kencrisg&theme=radical&layout=compact">
 </p>
 
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=kencrisg&theme=discord&margin-w=4">
+  <img src="https://github-trophies.vercel.app/?username=kencrisg&theme=discord&margin-w=4">
 </p>
